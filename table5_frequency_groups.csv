@@ -1,0 +1,5 @@
+group_id,class_count,delta_iou_pp,delta_precision_pp,delta_recall_pp
+1,38,0.62,0.36,0.43
+2,37,1.18,0.61,0.76
+3,37,1.67,1.05,1.17
+4,38,2.28,1.50,1.73

@@ -1,0 +1,8 @@
+seed,objective,rule,miou_pct
+800546295,ce_lovasz,reference,44.24
+800546295,focal,gamma_2,44.51
+800546295,ce_lovasz_cal,cal_0.08,45.02
+800546295,ce_lovasz_abl,abl_0.05,44.97
+800546295,ce_lovasz_pair,gradnorm,45.14
+800546295,ce_lovasz_pair,uncertainty,45.06
+800546295,ce_lovasz_pair,update_budgeting,45.38

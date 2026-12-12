@@ -1,0 +1,3 @@
+model,dataset,seed,updates,ce_miou_pct,ce_lovasz_miou_pct,corub_miou_pct,delta_vs_ce_lovasz_pp
+OffSeg-T,Cityscapes,800546295,80000,78.91,79.46,80.31,0.85
+SegFormer-B0,ADE20K,800546295,160000,37.63,38.21,38.87,0.66

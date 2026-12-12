@@ -1,0 +1,5 @@
+objective,lambda,mu,median_step_s,q95_step_s,peak_allocated_gib
+ce,,,0.424,0.427,20.46
+ce_pair,,1.0,0.543,0.569,22.83
+ce_lovasz,0.25,,1.070,1.141,27.52
+ce_lovasz_pair,0.25,1.0,1.184,1.253,29.86
