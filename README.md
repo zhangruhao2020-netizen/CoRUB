@@ -4,7 +4,7 @@
 
 > **Code availability**
 >
-> The experimental results are available in this repository. Training and evaluation code will be released upon acceptance of the paper.
+> The experimental results are publicly available in this repository. Training and evaluation code will be released upon acceptance of the paper.
 
 CoRUB uses the probability assigned to competing classes to weight a pairwise loss during training. It sets the auxiliary loss coefficients by measuring how much they change the AdamW update in the backbone and segmentation head. The inference network stays unchanged.
 
